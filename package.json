@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/elevate-your-journey",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a elevate-your-journey",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/elevate-your-journey.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://transpero.net/insider-tips-airport-taxi-ordering/"
+    },
+    "homepage": "https://transpero.net/insider-tips-airport-taxi-ordering/"
+}
